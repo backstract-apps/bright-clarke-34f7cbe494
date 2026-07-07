@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bright-clarke-34f7cbe494-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: bright-clarke-34f7cbe494
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
